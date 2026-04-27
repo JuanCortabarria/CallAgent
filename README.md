@@ -726,7 +726,15 @@ Ya existe una primera base ejecutable del agente textual para `Salón Aurora`:
 * calendario mock en `agent/calendar/mock_calendar.py`
 * policy engine inicial en `agent/policies/engine.py`
 * máquina de estados en `agent/states/machine.py`
+* orquestador textual determinístico en `agent/orchestrator.py`
+* demo por terminal en `agent/demo_chat.py`
 * tests en `agent/tests`
+
+## Ejecutar demo local
+
+```bash
+python3 -m agent.demo_chat
+```
 
 ## Ejecutar tests
 
